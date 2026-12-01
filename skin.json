@@ -1,0 +1,32 @@
+{
+  "id": "crimson-classroom",
+  "name": "绯色教室",
+  "nameEn": "Crimson Classroom",
+  "author": "local",
+  "tagline": "晨光与夜色，双配色绯色教室",
+  "taglineEn": "Crimson classroom in daylight and at night",
+  "description": "晨光 / 夜色两套配色，跟随 App 外观自动切换；全屏主视觉背景 + 半透明玻璃面板 + 侧栏插画与整区哥特角框；窗口顶部「应用 / 编辑」条的渐隐直接画在宿主 frame 元素自身的背景上（不叠浮层，所以不会被外壳盖住），靠运行时锚点定位、与 DOM 深度无关，高度跟随 --dsh-windows-titlebar-height，在接缝处归零、无横线；右上角最小化 / 最大化 / 关闭 是 Windows 的非客户区绘制，底色由渲染进程上报，皮肤把宿主用来测量的隐藏 span 置为透明，于是那块不再被涂成纸色，按钮直接落在同一渐变上；侧栏蒙色改用自己的一组变量（中性白 234,234,237 @ .58/.50/.66），不带粉调；浅色另用一套接近原图的亮版侧栏素材，插画清晰不再发灰，夜色零变化；侧栏角框默认改成纯 CSS 双线（外线 + 3px 缝 + 内线，直角，和输入框同一套配方），素材角框仍在外观面板里可选；欢迎页的品牌行（鲸鱼图标 + 探索未至之境 + 预览版）换成《ようこそ実力至上主義の教室へ》题字横条，只给宿主行打标签、不删 DOM，晨光 / 夜色各一套透明底字标；右上角「外观」胶囊可拖到窗口任意位置（含 Windows 标题栏，自动避开原生窗口按钮），面板分别切换主背景 / 侧边栏背景 / 角框，三项互相独立、各自可关闭（选「关闭」就只留配色底色），选择各自记住；主背景与侧栏还可分别调亮度与透明度。",
+  "tags": [
+    "anime",
+    "dark",
+    "light",
+    "simple",
+    "glass",
+    "switcher",
+    "gallery"
+  ],
+  "accent": "#d98fae",
+  "bodyAttr": "data-dsh-crimson-classroom",
+  "dshCompatibility": "0.2.2rc3",
+  "package": "@xuzijun/dsh-client-ui-skin-crimson-classroom",
+  "wiring": {
+    "id": "ui-skin-crimson-classroom",
+    "bundleWired": false
+  },
+  "preview": {
+    "light": "preview/light.webp",
+    "dark": "preview/dark.webp"
+  },
+  "desktopIcon": "assets/icons/skin.ico",
+  "order": 50
+}

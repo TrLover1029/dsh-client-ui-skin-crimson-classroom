@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "groups": [
+    {
+      "id": "backdrop",
+      "label": "主背景",
+      "items": [
+        {
+          "id": "backdrop-1",
+          "name": "一之濑·等候",
+          "file": "backdrop-1.webp"
+        },
+        {
+          "id": "backdrop-2",
+          "name": "唯一神·注视",
+          "file": "backdrop-2.webp"
+        },
+        {
+          "id": "backdrop-3",
+          "name": "坂柳·冬日",
+          "file": "backdrop-3.webp"
+        },
+        {
+          "id": "backdrop-4",
+          "name": "堀北·染色",
+          "file": "backdrop-4.webp"
+        },
+        {
+          "id": "backdrop-5",
+          "name": "夏日沙滩·合照",
+          "file": "backdrop-5.webp"
+        },
+        {
+          "id": "backdrop-6",
+          "name": "小恶魔·哭哭",
+          "file": "backdrop-6.webp"
+        },
+        {
+          "id": "backdrop-7",
+          "name": "日和·夕阳",
+          "file": "backdrop-7.webp"
+        }
+      ]
+    },
+    {
+      "id": "sidebar",
+      "label": "侧边栏背景",
+      "items": [
+        {
+          "id": "sidebar-1",
+          "name": "一之濑·初夜",
+          "file": "sidebar-art-1.webp"
+        },
+        {
+          "id": "sidebar-2",
+          "name": "七濑·夕阳",
+          "file": "sidebar-art-2.webp"
+        },
+        {
+          "id": "sidebar-3",
+          "name": "唯一神·校服",
+          "file": "sidebar-art-3.webp"
+        },
+        {
+          "id": "sidebar-4",
+          "name": "坂柳·礼服",
+          "file": "sidebar-art-4.webp"
+        },
+        {
+          "id": "sidebar-5",
+          "name": "堀北·和服",
+          "file": "sidebar-art-5.webp"
+        },
+        {
+          "id": "sidebar-6",
+          "name": "小恶魔·窥探",
+          "file": "sidebar-art-6.webp"
+        },
+        {
+          "id": "sidebar-7",
+          "name": "日和·落花",
+          "file": "sidebar-art-7.webp"
+        },
+        {
+          "id": "sidebar-8",
+          "name": "蓝姐·仰视",
+          "file": "sidebar-art-8.webp"
+        }
+      ]
+    },
+    {
+      "id": "corner",
+      "label": "角框",
+      "items": [
+        {
+          "id": "corner-1",
+          "name": "暗黑",
+          "file": "corner-1.webp",
+          "frame": {
+            "box": 62,
+            "art": 124,
+            "inset": 0.75,
+            "line": 1.5
+          }
+        }
+      ]
+    }
+  ]
+}

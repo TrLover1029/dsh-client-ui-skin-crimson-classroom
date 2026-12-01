@@ -1,0 +1,49 @@
+{
+  "name": "@xuzijun/dsh-client-ui-skin-crimson-classroom",
+  "version": "0.7.5",
+  "description": "Crimson Classroom (绯色教室) DSH skin, v0.7.5: dawn/night palettes follow the app appearance; backdrop, sidebar illustration and gothic corner frame switch independently via the draggable appearance pill, each with its own brightness/opacity sliders and an off state; light mode uses near-source bright sidebar cuts with a neutral white wash; the welcome brand row is replaced by the Japanese title lockup; the New Session bar wears crimson corner ticks, row hover a crimson mist, and the current session the main dialog's double-line frame with gold ink. Pure CSS/JS injection, zero host nodes touched.",
+  "icon": "assets/plugin-icon.png",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./skin.json": "./skin.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ],
+      "platform": "web"
+    }
+  },
+  "license": "UNLICENSED",
+  "private": false,
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh": ">=0.2.0-rc.2 <0.3.0-0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "skin.json",
+    "assets/runtime",
+    "assets/plugin-icon.png",
+    "assets/icons/*.ico",
+    "preview",
+    "scripts/build_assets.py",
+    "scripts/build_hero_brand.py",
+    "README.md"
+  ]
+}

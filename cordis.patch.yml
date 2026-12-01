@@ -1,0 +1,5 @@
+# Inserts this skin's public client entry into the web plugin roster.
+# Desktop: 插件 → 添加插件 → 填本目录绝对路径。CLI Web 版: dsh plugin --profile web add <path>
+- insert:
+    - id: ui-skin-crimson-classroom
+      name: '@xuzijun/dsh-client-ui-skin-crimson-classroom'
