@@ -1,0 +1,17 @@
+Crimson Classroom / 绯色教室
+
+Source code in this repository is licensed under the MIT License; see LICENSE.
+
+The images under assets/ and preview/ are NOT covered by that license. They are
+fan-made wallpapers, sidebar illustrations, key art and icons derived from
+ようこそ実力至上主義の教室へ (A Classroom of the Elite). Copyright in that work
+remains with its authors, publishers and licensors, and is not claimed here.
+The images are bundled only so the skin renders as its author intended; if you
+redistribute this repository or a build of it, keep this notice with it.
+
+本仓库的源代码以 MIT 许可发布，全文见 LICENSE。
+
+`assets/` 与 `preview/` 下的图片不在该许可范围内：它们是以
+《ようこそ実力至上主義の教室へ》（欢迎来到实力至上主义的教室）为原作的同人素材，
+著作权属于原作者、出版社与授权方，本仓库不作主张。打包进仓库只是为了让皮肤按作者
+设计的样子渲染；转发本仓库或其构建产物时请保留本说明。

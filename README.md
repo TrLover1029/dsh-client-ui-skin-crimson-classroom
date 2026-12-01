@@ -21,7 +21,8 @@ dsh-client-ui-skin-crimson-classroom/
 ├── cordis.patch.yml        # 把客户端入口插入 web 插件表
 ├── skin.json               # 皮肤元数据（id / bodyAttr / 预览图 / 桌面图标）
 ├── screenshots.json        # 市场详情页截图清单
-├── LICENSE                 # MIT（只覆盖代码，素材另见文末）
+├── LICENSE                 # MIT（只覆盖代码）
+├── NOTICE                  # 素材范围说明：图片不在 MIT 内
 ├── lib/
 │   ├── index.js            # node 侧：/skin-assets/crimson-classroom/ 静态图路由
 │   └── client.js           # 客户端：全部样式与运行时逻辑，ctx.effect 负责卸载
@@ -98,4 +99,4 @@ python scripts/build_hero_brand.py    # 欢迎页字标（晨光 / 夜色两版�
 
 代码——`package.json`、`cordis.patch.yml`、`skin.json`、`screenshots.json`、`lib/`、`scripts/`——以 **MIT** 发布，全文见 [LICENSE](LICENSE)。
 
-`assets/` 与 `preview/` 下的图片是以《ようこそ実力至上主義の教室へ》（欢迎来到实力至上主义的教室）为原作的同人素材，著作权属于原作者、出版社与授权方，**不在 MIT 授权范围内**。把它们打包进仓库只是为了让皮肤按作者设计的样子渲染；转发本仓库或其构建产物时请保留这条说明。
+`assets/` 与 `preview/` 下的图片不在该许可范围内（范围说明见 [NOTICE](NOTICE)）：它们是以《ようこそ実力至上主義の教室へ》（欢迎来到实力至上主义的教室）为原作的同人素材，著作权属于原作者、出版社与授权方。打包进仓库只是为了让皮肤按作者设计的样子渲染；转发本仓库或其构建产物时请保留这条说明。
