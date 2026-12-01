@@ -16,10 +16,12 @@
 ## 目录结构
 
 ```
-dsh-skin-crimson-classroom/
+dsh-client-ui-skin-crimson-classroom/
 ├── package.json            # 插件清单（入口 / 注入 / files 白名单）
 ├── cordis.patch.yml        # 把客户端入口插入 web 插件表
 ├── skin.json               # 皮肤元数据（id / bodyAttr / 预览图 / 桌面图标）
+├── screenshots.json        # 市场详情页截图清单
+├── LICENSE                 # MIT（只覆盖代码，素材另见文末）
 ├── lib/
 │   ├── index.js            # node 侧：/skin-assets/crimson-classroom/ 静态图路由
 │   └── client.js           # 客户端：全部样式与运行时逻辑，ctx.effect 负责卸载
@@ -43,16 +45,16 @@ dsh-skin-crimson-classroom/
 npx @deepseek-ai/dsh plugin --profile desktop add @xuzijun/dsh-client-ui-skin-crimson-classroom
 ```
 
-**方式二：本地目录安装**——DSH 里 **插件 → 添加插件**，填绝对路径：
-
-```
-D:\deepchajian\欢迎来到实力至上主义的教室\dsh-skin-crimson-classroom
-```
-
-或用 CLI（效果相同）：
+**方式二：从 GitHub 安装**——不想走 npm 也可以；`lib/` 已随仓库提交，装的时候不需要构建：
 
 ```bash
-"D:/deepseekharness/resources/runtime/cli/bin/dsh.cmd" plugin --profile desktop add "D:\deepchajian\欢迎来到实力至上主义的教室\dsh-skin-crimson-classroom"
+npx @deepseek-ai/dsh plugin --profile desktop add github:TrLover1029/dsh-client-ui-skin-crimson-classroom
+```
+
+**方式三：本地目录安装**——改代码时用。DSH 里 **插件 → 添加插件**，填本目录的绝对路径；或用 CLI：
+
+```bash
+npx @deepseek-ai/dsh plugin --profile desktop add "D:\path\to\dsh-client-ui-skin-crimson-classroom"
 ```
 
 - 路径必须是**绝对路径**，只写目录名会被当成 npm 包名去下载（404）
@@ -69,10 +71,9 @@ D:\deepchajian\欢迎来到实力至上主义的教室\dsh-skin-crimson-classroo
 
 ## 换素材
 
-往 `../素材库/` 对应文件夹增删图片后：
+在插件目录下，往 `../素材库/` 对应文件夹增删图片后执行：
 
 ```bash
-cd "D:/deepchajian/欢迎来到实力至上主义的教室/dsh-skin-crimson-classroom"
 python scripts/build_assets.py        # 主背景 / 侧栏(+亮版) / 角框 / 图标 / 清单
 python scripts/build_hero_brand.py    # 欢迎页字标（晨光 / 夜色两版）
 ```
@@ -84,7 +85,7 @@ python scripts/build_hero_brand.py    # 欢迎页字标（晨光 / 夜色两版�
 
 ## 卸载
 
-插件列表里停用或卸载本包即可；如需把 DSH 安装时改动的宿主配置还原，备份在 `../DSH安装备份/`。
+插件列表里停用或卸载本包即可；皮肤注入的样式、节点标记与 favicon 会随 `ctx.effect` 一并撤除。
 
 ## 已知取舍
 
@@ -92,3 +93,9 @@ python scripts/build_hero_brand.py    # 欢迎页字标（晨光 / 夜色两版�
 - 晨光亮度拉到 40% 时纸色归零，深色正文压在原图上会不好读（夜色拉到 160% 同理）；日常建议晨光 70–115%、夜色 85–160%
 - 背景图自带文字在极窄窗口下可能被 UI 盖住；侧栏已有左侧深色渐变保证正文可读
 - 输入框只有 CSS 双线框、没有装饰贴图，观感偏简约
+
+## 许可
+
+代码——`package.json`、`cordis.patch.yml`、`skin.json`、`screenshots.json`、`lib/`、`scripts/`——以 **MIT** 发布，全文见 [LICENSE](LICENSE)。
+
+`assets/` 与 `preview/` 下的图片是以《ようこそ実力至上主義の教室へ》（欢迎来到实力至上主义的教室）为原作的同人素材，著作权属于原作者、出版社与授权方，**不在 MIT 授权范围内**。把它们打包进仓库只是为了让皮肤按作者设计的样子渲染；转发本仓库或其构建产物时请保留这条说明。

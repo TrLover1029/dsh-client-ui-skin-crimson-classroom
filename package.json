@@ -22,7 +22,7 @@
       "platform": "web"
     }
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "private": false,
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
